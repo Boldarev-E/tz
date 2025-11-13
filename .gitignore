@@ -1,0 +1,43 @@
+# Environment files
+.env
+.env.backup
+.env.production
+.env.local
+
+# Docker volumes data (если монтируются локально)
+backend/database/database.sqlite
+backend/storage/logs/*
+backend/storage/framework/cache/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node modules
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build outputs
+backend/public/hot
+backend/public/storage
+backend/storage/*.key
+backend/vendor/
+
+frontend/.nuxt/
+frontend/.output/
+frontend/dist/
+
+# Testing
+coverage/
+.phpunit.result.cache
+

@@ -1,0 +1,53 @@
+# Node modules
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Vendor
+vendor/
+
+# Environment files
+.env
+.env.backup
+.env.production
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests
+tests/
+phpunit.xml
+.phpunit.result.cache
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Storage
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+
+# Database
+database/database.sqlite
+
+# Documentation
+*.md
+README.md
+CHANGELOG.md
+
+# Other
+.editorconfig
+.styleci.yml
+docker-compose.yml
+
